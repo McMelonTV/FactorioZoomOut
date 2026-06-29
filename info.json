@@ -1,0 +1,12 @@
+{
+    "name": "zoomout",
+    "version": "1.0.0",
+    "title": "ZoomOut",
+    "author": "McMelonTV",
+    "homepage": "https://github.com/McMelonTV/FactorioZoomOut",
+    "description": "Lets you zoom out further.",
+    "factorio_version": "2.1",
+    "dependencies": [
+        "base>=2.1.0"
+    ]
+}
